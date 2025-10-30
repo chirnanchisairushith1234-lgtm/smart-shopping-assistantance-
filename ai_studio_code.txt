@@ -1,0 +1,3 @@
+- Retrieve live product details (price, ratings, specs) using API calls.
+- Maintain user session memory (preferences, purchase history).
+- Generate discount alerts or bundle suggestions based on previous searches.
